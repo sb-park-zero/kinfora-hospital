@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Kinfora for Vet | Automatic respiratory rate for the ward</title>
-<meta name="description" content="No sensors, one camera. Measures the respiratory rate in every cage and alerts your phone when it crosses your threshold. Already running in vet hospitals.">
+<title>Kinfora for Vet | Contactless respiratory rate monitoring for veterinary wards</title>
+<meta name="description" content="Kinfora for Vet uses one camera to measure respiratory rate in every ward cage and alert your phone when it crosses your threshold.">
 <meta name="theme-color" content="#0B0D0C">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kinfora for Vet">
-<meta property="og:title" content="Kinfora for Vet | Automatic respiratory rate for the ward">
-<meta property="og:description" content="No sensors, one camera. Measures the respiratory rate in every cage and alerts your phone when it crosses your threshold. Already running in vet hospitals.">
+<meta property="og:title" content="Kinfora for Vet | Contactless respiratory rate monitoring for veterinary wards">
+<meta property="og:description" content="Kinfora for Vet uses one camera to measure respiratory rate in every ward cage and alert your phone when it crosses your threshold.">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="../assets/og-en.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -62,8 +62,8 @@ nav{display:flex;align-items:center;justify-content:space-between;padding-block:
 @media(max-width:820px){.navlinks a.t{display:none}}
 .navlinks a.lang{text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.06em;color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:7px 12px}.navlinks a.lang:hover{background:rgba(255,255,255,.1)}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center;padding-block:56px 110px;min-height:680px}
-.tag{display:inline-flex;gap:10px;align-items:center;font-size:14px;padding:7px 14px 7px 8px;border:1px solid rgba(255,255,255,.2);border-radius:999px;background:rgba(255,255,255,.06);backdrop-filter:blur(6px);color:#dfeae3}
-.tag b{background:var(--green-bright);color:#fff;border-radius:999px;padding:1px 9px;font-size:12px;letter-spacing:.04em}
+.tag{display:inline-flex;gap:10px;align-items:center;font-size:14px;padding:8px 18px;border:1px solid rgba(255,255,255,.2);border-radius:999px;background:rgba(255,255,255,.06);backdrop-filter:blur(6px);color:#dfeae3}
+.tag:has(b){padding-left:8px}.tag b{background:var(--green-bright);color:#fff;border-radius:999px;padding:1px 9px;font-size:12px;letter-spacing:.04em}
 .hero h1{font-size:clamp(40px,5.8vw,76px);font-weight:600;margin-top:22px;letter-spacing:-.025em;line-height:1.12}
 .hero .hl2{margin-top:18px;font-family:var(--display);font-weight:600;font-size:clamp(20px,2.4vw,32px);letter-spacing:-.02em;color:var(--green-bright)}
 .hero h1 em{font-style:normal;color:var(--green-bright);position:relative}
@@ -561,6 +561,71 @@ footer .biz{font-size:13px;color:#56655C;line-height:1.7}
 .float .dot{background:#fff!important;box-shadow:inset 0 0 0 1.5px #DCE3DB}.float .dot svg{width:22px;height:22px}
 .nx.now .nxi svg rect{fill:#fff}
 .card .ic{width:56px!important;height:56px;margin-bottom:14px}</style>
+<style id="m-fix">
+/* 모바일 레이아웃 보정 (2026-12-05) */
+@media (max-width:560px){
+section{padding-block:48px}
+.sp{padding-block:44px}
+.sp+.sp{padding-top:0}
+.sec-h{gap:10px;margin-bottom:24px}
+.sec-h p{font-size:16px}
+.split{row-gap:20px}
+.split>div>.sec-h:last-child{margin-bottom:0}
+.eyebrow{letter-spacing:.1em}
+.eyebrow::before{flex:none;align-self:flex-start;margin-top:calc(.75em - 1px)}
+.priv{gap:20px}
+.priv-head{margin-bottom:20px}
+.cam{gap:20px}
+.manual{margin-top:24px}
+.card{padding:18px;border-radius:20px;gap:8px}
+.card h3{font-size:18px}
+.grid2,.grid3,.grid4{gap:10px}
+.card>.ic{width:44px!important;height:44px;margin-bottom:0;border-radius:12px}
+.card>.ic svg{width:26px;height:26px}
+.card:has(>.ic){grid-template-columns:44px minmax(0,1fr);column-gap:14px;row-gap:2px;align-items:start}
+.card:has(>.ic)>.ic{grid-row:1/span 3}
+.card:has(>.ic)>:not(.ic){grid-column:2}
+.card.step{grid-template-columns:auto minmax(0,1fr);column-gap:10px;row-gap:4px;align-items:baseline}
+.card.step>.no{grid-column:1;grid-row:1}
+.card.step>h3{grid-column:2;grid-row:1}
+.card.step>:not(.no):not(h3){grid-column:2}
+.stats,.stats.s3{grid-template-columns:minmax(0,1fr);gap:8px}
+.stat{grid-template-columns:112px minmax(0,1fr);column-gap:14px;align-items:center;padding:14px 18px;border-radius:18px}
+.stat .n{font-size:26px!important}
+.stat .n small{display:block;margin:4px 0 0;font-size:13px;letter-spacing:0}
+.stat p{font-size:14px;line-height:1.5}
+.facts{grid-template-columns:minmax(0,1fr)!important;gap:8px!important}
+.fact{grid-template-columns:112px minmax(0,1fr);column-gap:14px;align-items:center;padding:14px 18px}
+.fact .n{font-size:26px!important}
+.fact p{font-size:14px}
+.flow{padding:4px 18px;border-radius:20px}
+.node{grid-template-columns:36px minmax(0,1fr);gap:12px;padding:14px 0}
+.node .ic{width:36px;height:36px;border-radius:10px}
+.node .ic svg{width:24px;height:24px}
+.node b{display:block;font-size:16px;line-height:1.4;margin-bottom:2px}
+.node p{font-size:13.5px;line-height:1.5}
+.hist .it{padding-bottom:20px}
+.techs,.duo{gap:10px}
+.final{padding:28px 22px;border-radius:28px;gap:14px}
+footer{padding-block:32px 40px}
+.vshots{display:grid;gap:20px;max-width:260px;margin-inline:auto}
+.vshots figure{margin:0;display:grid;gap:8px}
+.vshots img{width:100%;height:auto}
+.vshots figcaption{font-size:14px;color:var(--muted);text-align:center}
+.vshots figcaption b{display:block;color:var(--fg)}
+}
+</style>
+<style id="m-fix2">
+/* 2026-12-05 기본 여백 제거, 페이지 전환 부드럽게, 모바일 수치 카드 */
+html{background:#0b0d0c}
+body{margin:0!important}
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.25s}
+@media (max-width:560px){
+.fact{grid-template-columns:120px minmax(0,1fr)!important;column-gap:18px!important}
+.fact .n{font-size:24px!important;white-space:nowrap}
+}
+</style>
 </head>
 <body>
 <header class="hero">
@@ -569,44 +634,44 @@ footer .biz{font-size:13px;color:#56655C;line-height:1.7}
     <nav class="nav2">
       <div class="nrow"><a class="logo" href="./"><img src="../assets/26df82fb60d1.svg" alt="kinfora"><small>for Vet</small></a>
       <div class="ptabs"><a class="on" href="./">Ward camera</a><a href="about.html">About</a></div>
-      <div class="navlinks"><a class="home" href="https://kinfora.ai/global" target="_blank" rel="noopener">Kinfora Home ↗</a><a class="lang" href="../" lang="ko">KR</a>
+      <div class="navlinks"><a class="home" href="https://kinfora.ai/global" target="_blank" rel="noopener">Kinfora for Home ↗</a><a class="lang" href="../" lang="ko">한국어</a>
         <a class="btn glass nb" href="#apply" data-beta>Join the beta</a><a class="btn lime nb" href="#apply">Talk to us</a>
-        <details class="menu"><summary>Menu</summary><div class="menu-p"><p class="mh">Ward camera</p><a class="on" href="./">Overview</a><a href="how-it-works.html">How it works</a><a href="setup.html">Setup</a><a href="evidence.html">Evidence</a><a href="security.html">Security</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><p class="mh">LIMPID</p><a href="about.html">About</a><a href="https://kinfora.ai/global" target="_blank" rel="noopener">Kinfora Home ↗</a></div></details>
+        <details class="menu"><summary>Menu</summary><div class="menu-p"><p class="mh">Ward camera</p><a class="on" href="./">Overview</a><a href="how-it-works.html">How it works</a><a href="setup.html">Setup</a><a href="evidence.html">Evidence</a><a href="security.html">Security</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><p class="mh">LIMPID</p><a href="about.html">About</a><a href="https://kinfora.ai/global" target="_blank" rel="noopener">Kinfora for Home ↗</a></div></details>
       </div></div>
       <div class="srow"><a class="on" href="./">Overview</a><a href="how-it-works.html">How it works</a><a href="setup.html">Setup</a><a href="evidence.html">Evidence</a><a href="security.html">Security</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a></div>
     </nav>
     <div class="hero-grid">
       <div>
-        <span class="tag"><b>✓</b>Already running in vet hospitals</span>
-        <h1>Check<br>Respiratory<br>Rates.</h1><p class="hl2">No Sensors. One Camera.</p>
-        <p class="sub">Measures the respiratory rate in every cage and alerts your phone when it crosses your threshold.</p>
+        <span class="tag">Ward camera for veterinary hospitals</span>
+        <h1>Respiratory rates,<br>hands-free.</h1><p class="hl2">One camera for every cage. Nothing on the patient.</p>
+        <p class="sub">Measures breaths per minute in each cage and alerts your phone when a rate crosses your threshold.</p>
         <div class="cta"><a class="btn lime" href="#apply">Talk to us →</a><a class="btn glass" href="#demo">Try the ward demo</a></div>
       </div>
       <div class="stage" id="stage">
-        <div class="side"><div class="lyr lyr-alert"><div class="float a bob3"><span class="dot" style="background:#FDE6E6"><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M24 8c-6 0-10 4.5-10 10.5v7L10.5 31h27L34 25.5v-7C34 12.5 30 8 24 8z" fill="#CFCF3A"/><circle cx="24" cy="35.5" r="3.6" fill="#5B3A24"/><rect x="22.3" y="5" width="3.4" height="4" rx="1.7" fill="#5B3A24"/></svg></span><div><b>C1 at 30 breaths/min</b><br><span style="color:#5A695F">+14 above usual, just now</span></div></div></div><div class="lyr lyr-card"><div class="device bob2" id="device"><div class="scr"><div class="sb"><span><b>kinfora</b><span class="badge">Vet</span></span><span class="livepill">LIVE</span></div><p class="lbl">C1 live respiratory rate</p><div class="rr"><div class="num" id="heroNum">18<small>/min</small></div><span class="state" id="heroState">Stable</span></div><canvas id="ecg" aria-label="Sample breathing waveform"></canvas><div class="mini"><div>C1 usual<b>16</b></div><div>Peak<b id="heroMax">24</b></div><div>Readings<b id="heroCnt">8</b></div></div></div></div></div></div>
+        <div class="side"><div class="lyr lyr-alert"><div class="float a bob3"><span class="dot" style="background:#FDE6E6"><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M24 8c-6 0-10 4.5-10 10.5v7L10.5 31h27L34 25.5v-7C34 12.5 30 8 24 8z" fill="#CFCF3A"/><circle cx="24" cy="35.5" r="3.6" fill="#5B3A24"/><rect x="22.3" y="5" width="3.4" height="4" rx="1.7" fill="#5B3A24"/></svg></span><div><b>C1: 30 breaths/min</b><br><span style="color:#5A695F">14 above baseline · just now</span></div></div></div><div class="lyr lyr-card"><div class="device bob2" id="device"><div class="scr"><div class="sb"><span><b>kinfora</b><span class="badge">Vet</span></span><span class="livepill">LIVE</span></div><p class="lbl">C1 live respiratory rate</p><div class="rr"><div class="num" id="heroNum">18<small>/min</small></div><span class="state" id="heroState">Below threshold</span></div><canvas id="ecg" aria-label="Sample breathing waveform"></canvas><div class="mini"><div>C1 baseline<b>16</b></div><div>Peak<b id="heroMax">24</b></div><div>Readings<b id="heroCnt">8</b></div></div></div></div></div></div>
         <div class="lyr lyr-phone"><img class="mock bob" src="../assets/8964bdec360f.webp" alt="Kinfora for Vet app showing respiratory rates for 10 cages from one camera" width="840" height="1375"></div>
       </div>
     </div>
   </div>
 </header>
 
-<div class="marq" aria-hidden="true"><div class="track"><span>Automatic respiratory rate</span><span>Threshold alerts</span><span>Change from usual</span><span>Replay that moment</span><span>24-hour trend</span><span>Video stored locally at the hospital</span><span>Automatic respiratory rate</span><span>Threshold alerts</span><span>Change from usual</span><span>Replay that moment</span><span>24-hour trend</span><span>Video stored locally at the hospital</span></div></div>
+<div class="marq" aria-hidden="true"><div class="track"><span>Automatic respiratory rate measurement</span><span>Threshold alerts</span><span>Change from baseline</span><span>Video replay of any reading</span><span>24-hour trend</span><span>Video stays on-site</span><span>Automatic respiratory rate measurement</span><span>Threshold alerts</span><span>Change from baseline</span><span>Video replay of any reading</span><span>24-hour trend</span><span>Video stays on-site</span></div></div>
 <p class="cless"><b>Nothing touches the patient.</b> A camera outside the cage measures respiratory rate from chest movement alone.</p>
 
 <main>
 <section id="problem">
   <div class="wrap">
-    <div class="sec-h rv"><p class="eyebrow">The ward today</p><h2>The most important vital sign is still counted by hand, and only on rounds.</h2><p>From interviews with university animal hospital vets.</p></div>
+    <div class="sec-h rv"><p class="eyebrow">The ward today</p><h2>Respiratory rate is still counted by hand, and only on rounds.</h2><p>From interviews with veterinarians at a university animal hospital in Korea.</p></div>
     <div class="facts">
       <div class="fact rv"><span class="n" data-count="15" data-suf="s×4">0</span><p>Respiratory rate is counted by hand for 15 seconds and multiplied by 4.</p></div>
       <div class="fact dark rv"><span class="n" data-count="1" data-suf=" hr">0</span><p>Even critical patients are checked once an hour. Nothing is recorded in between.</p></div>
-      <div class="fact rv"><span class="n" style="font-size:clamp(34px,4vw,50px)">No alarm</span><p>Heart rate and blood pressure have device alarms. Respiratory rate does not.</p></div>
+      <div class="fact rv"><span class="n" style="font-size:clamp(34px,4vw,50px)">No alarm</span><p>Heart rate and blood pressure have device alarms. Respiratory rate usually does not.</p></div>
       <div class="fact rv"><span class="n" data-count="40" data-pre="Up to " data-suf="">0</span><p>At night, 2 veterinarians cover up to 40 inpatients.</p></div>
     </div>
-    <p class="src">Source: focus group of 6 to 7 veterinarians at a university animal hospital in Korea, November 2026. Size and staffing vary by hospital.</p>
+    <p class="src">Source: focus group with veterinarians at a university animal hospital in Korea, November 2026. Ward size and staffing vary by hospital.</p>
     <div class="manual rv">
-      <div class="old"><h3>Today: checked only on rounds</h3><p>No record and no alarm in the hour between rounds.</p><div class="gap" id="gapOld"></div></div>
-      <div class="new"><h3>Kinfora: recorded through the night</h3><p>Measured every time the patient rests, with a phone alert when it crosses your threshold.</p><div class="gap" id="gapNew"></div></div>
+      <div class="old"><h3>Today: checked only on rounds</h3><p>No record and no alarm between rounds.</p><div class="gap" id="gapOld"></div></div>
+      <div class="new"><h3>Kinfora: recorded through the night</h3><p>Measured whenever the patient is at rest, with a phone alert if it crosses your threshold.</p><div class="gap" id="gapNew"></div></div>
     </div>
   </div>
 </section>
@@ -614,26 +679,26 @@ footer .biz{font-size:13px;color:#56655C;line-height:1.7}
 <section id="camera" style="padding-top:0">
   <div class="wrap cam">
     <div class="rv"><div class="sec-h" style="margin-bottom:28px"><p class="eyebrow">Setup</p><h2>One camera watches the whole cage wall.</h2><p>No device to mount on each cage.</p></div>
-      <ul class="cam-pts"><li><b>No sensors</b><span>Nothing is attached to the animal, so there is nothing to come loose or reattach.</span></li><li><b>A zone per cage</b><span>Cage zones are set with the hospital during installation.</span></li><li><b>Empty cages skipped</b><span>Only occupied cages are measured.</span></li></ul></div>
+      <ul class="cam-pts"><li><b>No sensors</b><span>Nothing is attached to the animal, so there is nothing to come loose or reattach.</span></li><li><b>A zone per cage</b><span>We map each cage as its own zone with your team during installation.</span></li><li><b>Empty cages skipped</b><span>Only occupied cages are measured.</span></li></ul></div>
     <figure class="camfig rv"><div class="cam-dev"><svg viewBox="0 0 64 44" aria-hidden="true"><rect x="6" y="2" width="52" height="8" rx="3" fill="#C9D3CD"/><path d="M12 10h40v6a20 20 0 0 1-40 0z" fill="#E9EFEB"/><circle cx="32" cy="22" r="8" fill="#17231C"/><circle cx="32" cy="22" r="3.5" fill="#3D9470"/></svg></div><svg class="cone" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3D9470" stop-opacity=".55"/><stop offset="1" stop-color="#3D9470" stop-opacity=".12"/></linearGradient></defs><polygon points="50,0 0,100 100,100" fill="url(#cg)"/></svg><div class="cam-view"><img loading="lazy" decoding="async" src="../assets/31b96983d3aa.webp" alt="One camera view of a 10-cage ward wall with a respiratory rate on each cage" width="1320" height="830"><span class="bx" style="left:3.8%;top:6.6%;width:20.8%;height:28.3%"><i>A1 18</i></span><span class="bx" style="left:25.4%;top:4.2%;width:23.5%;height:30.1%"><i>A2 22</i></span><span class="bx" style="left:51.1%;top:4.2%;width:23.1%;height:30.1%"><i>A3 16</i></span><span class="bx" style="left:75.0%;top:6.0%;width:21.2%;height:30.1%"><i>A4 20</i></span><span class="bx" style="left:6.1%;top:38.0%;width:20.5%;height:25.9%"><i>B1 24</i></span><span class="bx" style="left:27.3%;top:36.7%;width:22.0%;height:27.1%"><i>B2 17</i></span><span class="bx" style="left:50.8%;top:36.7%;width:22.3%;height:27.1%"><i>B3 19</i></span><span class="bx" style="left:74.2%;top:38.0%;width:18.9%;height:25.9%"><i>B4 21</i></span><span class="bx hot" style="left:9.1%;top:65.7%;width:40.2%;height:27.1%"><i>C1 30 ↑</i></span><span class="bx" style="left:50.8%;top:65.7%;width:39.0%;height:27.1%"><i>C2 15</i></span><span class="scan" aria-hidden="true"></span></div></figure>
   </div>
 </section>
 
 <section id="demo" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-h rv"><p class="eyebrow">Try it</p><h2>Tap a cage. <br>Lower the threshold and the alert goes off.</h2></div>
+    <div class="sec-h rv"><p class="eyebrow">Try it</p><h2>Tap a cage, or lower the threshold <br>to trigger an alert.</h2></div>
     <div class="demo rv">
       <div class="left">
         <h3>10 cages,<br>one screen.</h3>
         <p class="d">Tap a cage to see its breathing waveform.</p>
         <div class="ward" id="ward"></div>
-        <div class="ctrl"><label for="thr">Alert threshold <b id="thrV">30 /min</b></label><input id="thr" type="range" min="18" max="44" value="30"></div>
+        <div class="ctrl"><label for="thr">Alert threshold <b id="thrV">30/min</b></label><input id="thr" type="range" min="18" max="44" value="30"></div>
         
       </div>
       <div class="right">
-        <div class="panel-top"><div class="big"><span id="bigRR">16</span><small>/min</small></div><div class="sel" id="selName">C1, inpatient</div></div>
+        <div class="panel-top"><div class="big"><span id="bigRR">16</span><small>/min</small></div><div class="sel" id="selName">C1 · dog, inpatient</div></div>
         <canvas id="demoWave" aria-label="Sample breathing waveform for the selected cage"></canvas>
-        <div class="toast" id="toast" role="status"><span class="ic">!</span><div><b id="toastT">C1 at 30/min (threshold 30)</b><small id="toastS">Just now, replay that moment</small></div></div>
+        <div class="toast" id="toast" role="status"><span class="ic">!</span><div><b id="toastT">C1 reached 30/min (threshold 30)</b><small id="toastS">Just now · Tap to replay</small></div></div>
       </div>
     </div>
   </div>
@@ -641,34 +706,34 @@ footer .biz{font-size:13px;color:#56655C;line-height:1.7}
 
 <section id="features" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-h rv"><p class="eyebrow">Features</p><h2>From monitoring to handover, <br>in one app.</h2><a class="more" href="how-it-works.html">More on how it works →</a></div>
+    <div class="sec-h rv"><p class="eyebrow">Features</p><h2>From monitoring to handoff, <br>in one app.</h2><a class="more" href="how-it-works.html">More on how it works →</a></div>
     <div class="bento">
-      <div class="tile t1 rv"><h3>Respiratory log and 24-hour trend</h3><p>Every time it went over the threshold overnight stays marked in red, easy to see at handover.</p>
+      <div class="tile t1 rv"><h3>Respiratory log and 24-hour trend</h3><p>Every overnight threshold crossing stays marked in red for easy review at shift handoff.</p>
         <div class="vis"><svg viewBox="0 0 600 130" style="width:100%;height:auto" id="trend" role="img" aria-label="Sample respiratory rate trend"></svg></div></div>
-      <div class="tile t2 rv"><h3>Playback</h3><p>Tap a point on the graph to open the video from that moment and see for yourself what happened.</p>
+      <div class="tile t2 rv"><h3>Playback</h3><p>Tap any point on the graph to watch the video from that moment.</p>
         <div class="tl vis" aria-hidden="true"><span class="rail"></span><i style="left:3%;width:9%;background:var(--amber)"></i><i style="left:15%;width:7%;background:#C0392B"></i><i style="left:27%;width:15%;background:#8E1B1B"></i><i style="left:48%;width:10%;background:var(--amber)"></i><i style="left:62%;width:8%;background:#8E1B1B"></i><span class="playhead"></span></div></div>
-      <div class="tile t3 rv"><h3>Alerts per cage</h3><p>Choose which cages alert you, and see how far each one is from its usual rate.</p>
+      <div class="tile t3 rv"><h3>Alerts per cage</h3><p>Choose which cages alert you, and see how far each one is from its baseline.</p>
         <div class="bars vis" aria-hidden="true"><i style="height:30%"></i><i style="height:42%"></i><i style="height:36%"></i><i style="height:55%"></i><i class="r" style="height:92%"></i><i style="height:48%"></i><i style="height:34%"></i><i style="height:40%"></i></div></div>
-      <div class="tile t4 rv"><h3>Video stored locally at the hospital</h3><p>Recorded only on the set-top box at your hospital, with no video files on Kinfora servers.</p>
-        <div class="vis"><svg class="stb" viewBox="0 0 220 90" role="img" aria-label="Kinfora set-top box installed at the hospital"><rect x="10" y="22" width="200" height="50" rx="10" fill="#17231C"/><rect x="10" y="22" width="200" height="12" rx="6" fill="#2E5D45"/><circle cx="34" cy="53" r="5" fill="#3D9470"/><circle cx="34" cy="53" r="9" fill="none" stroke="#3D9470" stroke-opacity=".35" stroke-width="2"/><rect x="56" y="49" width="60" height="8" rx="4" fill="#3A4A41"/><rect x="150" y="46" width="44" height="14" rx="3" fill="#0B0D0C"/><rect x="30" y="72" width="14" height="6" rx="2" fill="#5A695F"/><rect x="176" y="72" width="14" height="6" rx="2" fill="#5A695F"/><text x="110" y="16" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor">Set-top box at the hospital</text></svg></div></div>
-      <div class="tile t5 rv"><h3>Measured only at rest</h3><p>Only breaths during sleep and rest are counted. Movement and panting are logged as counts.</p>
-        <div class="shield"><span style="background:rgba(255,255,255,.55)">Sleep</span><span style="background:rgba(255,255,255,.55)">Rest</span><span style="background:rgba(0,0,0,.12)">Movement count</span></div></div>
+      <div class="tile t4 rv"><h3>Video stays on-site</h3><p>Recorded only on the analysis unit in your hospital. No video files are kept on Kinfora servers.</p>
+        <div class="vis"><svg class="stb" viewBox="0 0 220 90" role="img" aria-label="Kinfora analysis unit installed at the hospital"><rect x="10" y="22" width="200" height="50" rx="10" fill="#17231C"/><rect x="10" y="22" width="200" height="12" rx="6" fill="#2E5D45"/><circle cx="34" cy="53" r="5" fill="#3D9470"/><circle cx="34" cy="53" r="9" fill="none" stroke="#3D9470" stroke-opacity=".35" stroke-width="2"/><rect x="56" y="49" width="60" height="8" rx="4" fill="#3A4A41"/><rect x="150" y="46" width="44" height="14" rx="3" fill="#0B0D0C"/><rect x="30" y="72" width="14" height="6" rx="2" fill="#5A695F"/><rect x="176" y="72" width="14" height="6" rx="2" fill="#5A695F"/><text x="110" y="16" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor">Analysis unit at the hospital</text></svg></div></div>
+      <div class="tile t5 rv"><h3>Measured only at rest</h3><p>Only breaths during sleep and rest are counted. Movement and panting are logged as event counts only.</p>
+        <div class="shield"><span style="background:rgba(255,255,255,.55)">Sleep</span><span style="background:rgba(255,255,255,.55)">Rest</span><span style="background:rgba(0,0,0,.12)">Movement events</span></div></div>
     </div>
   </div>
 </section>
 
 <section id="next" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-h rv"><p class="eyebrow">What comes next</p><h2>Next up: <br>behavior monitoring.</h2><p>We are adapting the behavior recognition proven in the Kinfora home camera for hospital wards.</p></div>
-    <div class="next-grid"><div class="nx now rv"><div class="nxi"><svg viewBox="0 0 84 84" width="84" height="84" role="img" aria-label="Breathing waveform"><rect x="1" y="1" width="82" height="82" rx="18" fill="#fff" stroke="#DCE3DB" stroke-width="2"/><path d="M12 46 C20 46 22 30 30 30 S40 58 48 58 S58 30 66 30 S72 46 74 46" fill="none" stroke="#2E7A5A" stroke-width="5" stroke-linecap="round"/></svg></div><span class="nst">Available now</span><h3>Respiratory rate</h3><p>Measures the respiratory rate in every cage and alerts above your threshold.</p></div><div class="nx rv"><div class="nxi"><img loading="lazy" decoding="async" src="../assets/c203b9b79d0d.png" alt="Vomiting" width="84" height="84"></div><span class="nst">Coming next</span><h3>Vomiting</h3><p>Alerts the moment an animal vomits and keeps the video from that time.</p></div><div class="nx rv"><div class="nxi"><img loading="lazy" decoding="async" src="../assets/e81b346bb9fc.png" alt="Coughing" width="84" height="84"></div><span class="nst">Coming next</span><h3>Coughing</h3><p>Logs when coughing happens and how often.</p></div><div class="nx rv"><div class="nxi"><img loading="lazy" decoding="async" src="../assets/48ca6379e42b.png" alt="Whining" width="84" height="84"></div><span class="nst">Coming next</span><h3>Whining and barking</h3><p>Flags signs of pain or distress so they are not missed.</p></div><div class="nx rv"><div class="nxi"><img loading="lazy" decoding="async" src="../assets/17cd8ad81597.png" alt="Prayer position" width="84" height="84"></div><span class="nst">Coming next</span><h3>Prayer position</h3><p>Recognizes the posture animals take with abdominal pain.</p></div><div class="nx rv"><div class="nxi"><img loading="lazy" decoding="async" src="../assets/3f672bab0ea8.png" alt="Circling" width="84" height="84"></div><span class="nst">Coming next</span><h3>Circling</h3><p>Logs it as unusual behavior.</p></div><div class="nx rv"><div class="nxi"><img loading="lazy" decoding="async" src="../assets/4ef2c29389fe.png" alt="Licking" width="84" height="84"><img loading="lazy" decoding="async" src="../assets/d7e68d455b6e.png" alt="Scratching" width="84" height="84"></div><span class="nst">Coming next</span><h3>Licking and scratching</h3><p>Alerts when an animal licks or scratches at a surgical site.</p></div><div class="nx rv"><div class="nxi"><img loading="lazy" decoding="async" src="../assets/466de1813b3e.png" alt="Urination" width="84" height="84"><img loading="lazy" decoding="async" src="../assets/3577fe4dc5a5.png" alt="Defecation" width="84" height="84"></div><span class="nst">Coming next</span><h3>Urination and defecation</h3><p>Logs urination and defecation times automatically.</p></div><div class="nx rv"><div class="nxi"><img loading="lazy" decoding="async" src="../assets/14496cfb98ba.png" alt="Eating" width="84" height="84"><img loading="lazy" decoding="async" src="../assets/4a7cc6c0f191.png" alt="Drinking" width="84" height="84"></div><span class="nst">Coming next</span><h3>Eating and drinking</h3><p>Keeps a record of changes in appetite and water intake.</p></div></div>
+    <div class="sec-h rv"><p class="eyebrow">What comes next</p><h2>Next up: <br>behavior monitoring.</h2><p>We are adapting the behavior recognition used in the Kinfora home camera for hospital wards.</p></div>
+    <div class="next-grid"><div class="nx now rv"><div class="nxi"><svg viewBox="0 0 84 84" width="84" height="84" role="img" aria-label="Breathing waveform"><rect x="1" y="1" width="82" height="82" rx="18" fill="#fff" stroke="#DCE3DB" stroke-width="2"/><path d="M12 46 C20 46 22 30 30 30 S40 58 48 58 S58 30 66 30 S72 46 74 46" fill="none" stroke="#2E7A5A" stroke-width="5" stroke-linecap="round"/></svg></div><span class="nst">Available now</span><h3>Respiratory rate</h3><p>Measures the respiratory rate in every cage and alerts you when it goes above your threshold.</p></div><div class="nx rv"><div class="nxi"><img loading="lazy" decoding="async" src="../assets/c203b9b79d0d.png" alt="Vomiting" width="84" height="84"></div><span class="nst">Coming soon</span><h3>Vomiting</h3><p>Alerts when an animal vomits and saves the clip.</p></div><div class="nx rv"><div class="nxi"><img loading="lazy" decoding="async" src="../assets/e81b346bb9fc.png" alt="Coughing" width="84" height="84"></div><span class="nst">Coming soon</span><h3>Coughing</h3><p>Logs when coughing happens and how often.</p></div><div class="nx rv"><div class="nxi"><img loading="lazy" decoding="async" src="../assets/48ca6379e42b.png" alt="Whining" width="84" height="84"></div><span class="nst">Coming soon</span><h3>Whining and barking</h3><p>Flags whining and barking episodes.</p></div><div class="nx rv"><div class="nxi"><img loading="lazy" decoding="async" src="../assets/17cd8ad81597.png" alt="Prayer position" width="84" height="84"></div><span class="nst">Coming soon</span><h3>Prayer position</h3><p>Logs when an animal holds the prayer position.</p></div><div class="nx rv"><div class="nxi"><img loading="lazy" decoding="async" src="../assets/3f672bab0ea8.png" alt="Circling" width="84" height="84"></div><span class="nst">Coming soon</span><h3>Circling</h3><p>Logs circling episodes.</p></div><div class="nx rv"><div class="nxi"><img loading="lazy" decoding="async" src="../assets/4ef2c29389fe.png" alt="Licking" width="84" height="84"><img loading="lazy" decoding="async" src="../assets/d7e68d455b6e.png" alt="Scratching" width="84" height="84"></div><span class="nst">Coming soon</span><h3>Licking and scratching</h3><p>Alerts when an animal licks or scratches at a surgical site.</p></div><div class="nx rv"><div class="nxi"><img loading="lazy" decoding="async" src="../assets/466de1813b3e.png" alt="Urination" width="84" height="84"><img loading="lazy" decoding="async" src="../assets/3577fe4dc5a5.png" alt="Defecation" width="84" height="84"></div><span class="nst">Coming soon</span><h3>Urination and defecation</h3><p>Logs urination and defecation times automatically.</p></div><div class="nx rv"><div class="nxi"><img loading="lazy" decoding="async" src="../assets/14496cfb98ba.png" alt="Eating" width="84" height="84"><img loading="lazy" decoding="async" src="../assets/4a7cc6c0f191.png" alt="Drinking" width="84" height="84"></div><span class="nst">Coming soon</span><h3>Eating and drinking</h3><p>Records eating and drinking so changes are easy to see.</p></div></div>
   </div>
 </section>
 
 <section id="trust" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-h rv"><p class="eyebrow">Evidence</p><h2>Compared with respiratory rates <br>counted by experienced veterinarians.</h2><a class="more" href="evidence.html">See the evidence →</a></div>
+    <div class="sec-h rv"><p class="eyebrow">Evidence</p><h2>Compared with rates counted <br>by experienced veterinarians.</h2><a class="more" href="evidence.html">See the evidence →</a></div>
     <div class="ev">
-      <div class="icc rv"><span class="ring"></span><p style="font-weight:700;letter-spacing:.12em;font-size:14px;color:var(--mint)">ICC, preliminary</p><div class="n">0<span>.</span><span data-count="887" data-fixed="1">887</span></div><p>In a preliminary study, agreement with experienced veterinarian reads was very high, with no statistical difference from junior veterinarian reads. Based on 38 dogs and 370 videos.</p></div>
+      <div class="icc rv"><span class="ring"></span><p style="font-weight:700;letter-spacing:.12em;font-size:14px;color:var(--mint)">ICC, preliminary</p><div class="n">0<span>.</span><span data-count="887" data-fixed="1">887</span></div><p>In a preliminary study, agreement with counts by experienced veterinarians was good (ICC 0.887), with no statistically significant difference from junior veterinarians’ counts. Based on 38 dogs and 370 videos.</p></div>
     </div>
   </div>
 </section>
@@ -678,30 +743,30 @@ footer .biz{font-size:13px;color:#56655C;line-height:1.7}
     <div class="sec-h priv-head rv"><p class="eyebrow">Privacy and staff on camera</p><h2>Video is stored only at your hospital.</h2><a class="more" href="security.html">More on security →</a></div>
     <div class="priv aligned">
       <div class="rv"><div class="flow">
-        <div class="node"><span class="ic"><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><rect x="9" y="9" width="30" height="6" rx="3" fill="#C9D3CD"/><path d="M13 15h22v6a11 11 0 0 1-22 0z" fill="#E4EAE5"/><circle cx="24" cy="22" r="6.5" fill="#17231C"/><circle cx="24" cy="22" r="2.6" fill="#8CC7AA"/><circle cx="35" cy="34" r="3" fill="#E0564F"/></svg></span><div><b>Stored locally on the hospital set-top box</b><p>Recorded video stays only on the Kinfora set-top box installed at your hospital.</p></div></div>
+        <div class="node"><span class="ic"><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><rect x="9" y="9" width="30" height="6" rx="3" fill="#C9D3CD"/><path d="M13 15h22v6a11 11 0 0 1-22 0z" fill="#E4EAE5"/><circle cx="24" cy="22" r="6.5" fill="#17231C"/><circle cx="24" cy="22" r="2.6" fill="#8CC7AA"/><circle cx="35" cy="34" r="3" fill="#E0564F"/></svg></span><div><b>Stored on-site</b><p>Recorded video stays only on the analysis unit installed at your hospital.</p></div></div>
         <div class="node"><span class="ic"><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M24 6l14 5v10c0 9.5-6 16-14 20-8-4-14-10.5-14-20V11z" fill="#2E7A5A"/><path d="M24 10l10 3.6v7.6c0 7-4.3 12-10 15.2z" fill="#3D9470"/><path d="M18 24l4.5 4.5L31 20" fill="none" stroke="#CFCF3A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>No video files on Kinfora servers</b><p>Only respiratory and movement records are kept, for the contract period.</p></div></div>
-        <div class="node"><span class="ic"><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><rect x="15" y="6" width="18" height="36" rx="4" fill="#17231C"/><rect x="17.5" y="10" width="13" height="26" rx="2" fill="#8CC7AA"/><path d="M22 19.5v7l6-3.5z" fill="#CFCF3A"/><rect x="21" y="38" width="6" height="1.6" rx=".8" fill="#5A695F"/></svg></span><div><b>Live relay only when viewed in the app</b><p>Streamed in real time through AWS video relay in the Seoul region.</p></div></div>
+        <div class="node"><span class="ic"><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><rect x="15" y="6" width="18" height="36" rx="4" fill="#17231C"/><rect x="17.5" y="10" width="13" height="26" rx="2" fill="#8CC7AA"/><path d="M22 19.5v7l6-3.5z" fill="#CFCF3A"/><rect x="21" y="38" width="6" height="1.6" rx=".8" fill="#5A695F"/></svg></span><div><b>Live relay only when viewed in the app</b><p>Streamed in real time through an AWS relay server in Seoul, South Korea. Nothing is stored.</p></div></div>
       </div></div>
       <div class="faq rv">
-      <details open><summary>We are concerned about staff being filmed.</summary><p>The camera faces the cage wall, and its position and coverage are agreed with the hospital before installation.</p></details>
-      <details><summary>Who is responsible for processing the video?</summary><p>The hospital. Kinfora processes the video on the hospital’s behalf. Details are in our privacy policy.</p></details>
+      <details open><summary>Will our staff be on camera?</summary><p>The camera faces the cage wall, and its position and coverage are agreed with the hospital before installation.</p></details>
+      <details><summary>Who controls the video?</summary><p>Your hospital does. Kinfora handles it only on your hospital’s behalf, as described in our privacy policy.</p></details>
     </div>
     </div>
   </div>
 </section>
 
-<section id="company" style="padding-top:0"><div class="wrap"><div class="sec-h rv"><p class="eyebrow">About</p><h2>Built by veterinarians <br>and AI researchers.</h2><p>We brought the behavior-reading technology behind Kinfora, our AI pet camera for homes, into the hospital ward.</p></div><div class="rv" style="display:grid;gap:22px"><div class="cred slim"><div class="inv row"><div class="lt"><img src="../assets/investors-w/samsung-fire.webp" alt="Samsung Fire &amp; Marine" loading="lazy" style="--h:40px"></div><div class="lt"><img src="../assets/investors-w/infobank.webp" alt="infobank" loading="lazy" style="--h:30px"></div><div class="lt"><img src="../assets/investors-w/oracle-vc.webp" alt="Oracle Venture Investment" loading="lazy" style="--h:36px"></div><div class="lt"><img src="../assets/investors-w/knu-holdings.webp" alt="KNU Holdings" loading="lazy" style="--h:50px"></div><div class="lt"><img src="../assets/investors-w/kvic.webp" alt="Korea Venture Investment Corp." loading="lazy" style="--h:32px"></div><div class="lt"><img src="../assets/investors-w/invention-lab.webp" alt="The Invention Lab" loading="lazy" style="--h:54px"></div><div class="lt"><img src="../assets/investors-w/dhp.webp" alt="Digital Healthcare Partners" loading="lazy" style="--h:32px"></div><div class="lt"><img src="../assets/investors-w/cntt.webp" alt="CNTTECH" loading="lazy" style="--h:36px"></div><div class="lt"><img src="../assets/investors-w/kodit.webp" alt="KODIT" loading="lazy" style="--h:28px"></div></div></div><div class="cta-row"><a class="btn green" href="about.html">More about us →</a><a class="btn ghost" href="https://kinfora.ai/global" target="_blank" rel="noopener">See the Kinfora home camera ↗</a></div></div></div></section>
+<section id="company" style="padding-top:0"><div class="wrap"><div class="sec-h rv"><p class="eyebrow">About</p><h2>Built by veterinarians <br>and AI researchers.</h2><p>We brought the behavior recognition technology behind Kinfora, our AI home pet camera, into the hospital ward.</p></div><div class="rv" style="display:grid;gap:22px"><div class="cred slim"><div class="inv row"><div class="lt"><img src="../assets/investors-w-en/samsung-fire.webp" alt="Samsung Fire &amp; Marine Insurance" loading="lazy" style="--h:36px"></div><div class="lt"><img src="../assets/investors-w/infobank.webp" alt="Infobank" loading="lazy" style="--h:30px"></div><div class="lt"><img src="../assets/investors-w/oracle-vc.webp" alt="Oracle Venture Investment" loading="lazy" style="--h:36px"></div><div class="lt"><img src="../assets/investors-w-en/knu-holdings.webp" alt="KNU Holdings" loading="lazy" style="--h:22px"></div><div class="lt"><img src="../assets/investors-w-en/kvic.webp" alt="Korea Venture Investment Corp. (KVIC)" loading="lazy" style="--h:36px"></div><div class="lt"><img src="../assets/investors-w/invention-lab.webp" alt="The Invention Lab" loading="lazy" style="--h:54px"></div><div class="lt"><img src="../assets/investors-w/dhp.webp" alt="Digital Healthcare Partners" loading="lazy" style="--h:32px"></div><div class="lt"><img src="../assets/investors-w/cntt.webp" alt="CNTTECH" loading="lazy" style="--h:36px"></div><div class="lt"><img src="../assets/investors-w-en/kodit.webp" alt="Korea Credit Guarantee Fund (KODIT)" loading="lazy" style="--h:40px"></div></div></div><div class="cta-row"><a class="btn green" href="about.html">More about us →</a><a class="btn ghost" href="https://kinfora.ai/global" target="_blank" rel="noopener">See the Kinfora home camera ↗</a></div></div></div></section>
 
-<section id="beta" style="padding-top:0"><div class="wrap"><div class="callout rv"><p class="eyebrow">Pricing</p><h3>We are recruiting beta hospitals.</h3><p class="lede">Installation and use are free for beta hospitals.<br>Standard pricing will be announced later.</p><div class="cta-row"><a class="btn ghost" href="pricing.html">See beta terms →</a><a class="btn lime" href="#apply" data-beta>Join the beta →</a></div></div></div></section>
+<section id="beta" style="padding-top:0"><div class="wrap"><div class="callout rv"><p class="eyebrow">Pricing</p><h3>We’re looking for beta hospitals.</h3><p class="lede">Installation and use are free for beta hospitals.<br>Standard pricing will be announced later.</p><div class="cta-row"><a class="btn ghost" href="pricing.html">See beta terms →</a><a class="btn lime" href="#apply" data-beta>Join the beta →</a></div></div></div></section>
 
 <section id="faq" style="padding-top:0">
   <div class="wrap priv">
     <div class="rv"><div class="sec-h" style="margin-bottom:0"><p class="eyebrow">FAQ</p><h2>Good to know before you start.</h2><a class="more" href="faq.html">More questions →</a></div></div>
     <div class="faq rv">
       <details><summary>When is the respiratory rate measured?</summary><p>Only while the patient is asleep or resting. Movement and panting are shown as counts only.</p></details>
-      <details><summary>Does it replace diagnosis?</summary><p>No. It measures and displays respiratory rate and alerts when it crosses your threshold. Clinical judgment stays with the veterinarian.</p></details>
-      <details><summary>Is it approved as a veterinary medical device?</summary><p>We are preparing for veterinary medical device (software) approval in Korea.</p></details>
-      <details><summary>Will it work with our cameras?</summary><p>It depends on camera quality and installation, so we check it with you first.</p></details>
+      <details><summary>Does it replace clinical judgment?</summary><p>No. It measures and displays respiratory rate and alerts when it crosses your threshold. Clinical judgment stays with the veterinarian.</p></details>
+      <details><summary>Is it approved as a veterinary medical device?</summary><p>Not yet. We are preparing to apply for approval in Korea as veterinary medical device software.</p></details>
+      <details><summary>Will it work with our cameras?</summary><p>It depends on camera quality and placement, so we check with you first.</p></details>
     </div>
   </div>
 </section>
@@ -710,9 +775,9 @@ footer .biz{font-size:13px;color:#56655C;line-height:1.7}
   <div class="wrap">
     <div class="final rv"><canvas id="waveFinal" aria-hidden="true"></canvas>
       <p class="eyebrow" style="color:var(--mint)">Get in touch</p>
-      <h2>Tonight’s ward, <br>watched <em>in numbers</em>.</h2>
-      <p>Pick the product you are interested in,<br>and we will explain adoption and pricing.</p>
-      <form class="lead-form" id="leadForm" novalidate><fieldset class="f full"><legend>Request type</legend><div class="seg"><label><input type="radio" name="type" value="consult" checked><span>Talk to us</span></label><label><input type="radio" name="type" value="beta"><span>Join the beta</span></label></div></fieldset><div class="f"><label for="lf-h">Hospital name<i aria-hidden="true">*</i></label><input id="lf-h" name="hospital" autocomplete="organization" required></div><div class="f"><label for="lf-n">Your name and title<i aria-hidden="true">*</i></label><input id="lf-n" name="name" autocomplete="name" placeholder="e.g. Dr. Kim, hospital director" required></div><div class="f"><label for="lf-p">Phone</label><input id="lf-p" name="phone" type="tel" autocomplete="tel" inputmode="tel"></div><div class="f"><label for="lf-e">Email<i aria-hidden="true">*</i></label><input id="lf-e" name="email" type="email" autocomplete="email" required></div><div class="f ward-f"><label for="lf-c">Number of ward cages</label><select id="lf-c" name="cages"><option value="">Select</option><option>Up to 10</option><option>11 to 20</option><option>21 to 40</option><option>More than 40</option></select></div><div class="f ward-f"><label for="lf-cam">Current cameras</label><input id="lf-cam" name="camera" placeholder="e.g. 2 ceiling CCTV cameras, none"></div><div class="f full"><label for="lf-m">Message</label><textarea id="lf-m" name="message" placeholder="Questions, or a good time to reach you."></textarea></div><div class="hp" aria-hidden="true"><label for="lf-w">website</label><input id="lf-w" name="website" tabindex="-1" autocomplete="off"></div><div class="f full"><label class="agree"><input type="checkbox" name="agree" required><span>I agree to the collection and use of my personal information. (Required)</span></label><p class="terms">Collected: hospital name, name and title, phone, email, message. Purpose: to contact you about getting started. Retention: deleted without delay once the consultation is complete. You may decline, but we cannot take your request without it.</p></div><button class="btn lime full" type="submit">Talk to us →</button><p class="msg full" id="leadMsg" role="status" aria-live="polite"></p></form>
+      <h2>See tonight’s ward <br><em>in real numbers</em>.</h2>
+      <p>Tell us about your ward,<br>and we’ll walk you through setup and pricing.</p>
+      <form class="lead-form" id="leadForm" novalidate><fieldset class="f full"><legend>I’d like to</legend><div class="seg"><label><input type="radio" name="type" value="consult" checked><span>Talk to us</span></label><label><input type="radio" name="type" value="beta"><span>Join the beta</span></label></div></fieldset><div class="f"><label for="lf-h">Hospital or clinic name<i aria-hidden="true">*</i></label><input id="lf-h" name="hospital" autocomplete="organization" required></div><div class="f"><label for="lf-n">Your name and title<i aria-hidden="true">*</i></label><input id="lf-n" name="name" autocomplete="name" placeholder="e.g. Dr. Jane Smith, Medical Director" required></div><div class="f"><label for="lf-p">Phone</label><input id="lf-p" name="phone" type="tel" autocomplete="tel" inputmode="tel"></div><div class="f"><label for="lf-e">Email<i aria-hidden="true">*</i></label><input id="lf-e" name="email" type="email" autocomplete="email" required></div><div class="f ward-f"><label for="lf-c">Number of ward cages or kennels</label><select id="lf-c" name="cages"><option value="">Select one</option><option>Up to 10</option><option>11 to 20</option><option>21 to 40</option><option>More than 40</option></select></div><div class="f ward-f"><label for="lf-cam">Existing cameras</label><input id="lf-cam" name="camera" placeholder="e.g. 2 ceiling-mounted security cameras, or none"></div><div class="f full"><label for="lf-m">Message</label><textarea id="lf-m" name="message" placeholder="Questions, or a good time to reach you."></textarea></div><div class="hp" aria-hidden="true"><label for="lf-w">website</label><input id="lf-w" name="website" tabindex="-1" autocomplete="off"></div><div class="f full"><label class="agree"><input type="checkbox" name="agree" required><span>I agree to Kinfora collecting and using this information to contact me. (Required)</span></label><p class="terms">Collected: hospital name, name and title, phone, email, message. Purpose: to contact you about getting started. Retention: deleted promptly after the consultation ends. You may decline, but we won’t be able to process your request.</p></div><button class="btn lime full" type="submit">Talk to us →</button><p class="msg full" id="leadMsg" role="status" aria-live="polite"></p></form>
     </div>
   </div>
 </section>
@@ -720,7 +785,7 @@ footer .biz{font-size:13px;color:#56655C;line-height:1.7}
 
 <footer class="wrap">
   <div class="logo"><img class="lg-light" src="../assets/9d980cfade4e.svg" alt="kinfora"><img class="lg-dark" src="../assets/26df82fb60d1.svg" alt="kinfora"><small style="border-color:var(--line)">for Vet</small></div>
-  <p>Kinfora for Vet is software that measures respiratory rate from ward video, displays it, and alerts when it crosses a threshold set by the veterinarian. It does not diagnose or determine disease.</p><p class="biz">LIMPID Corp. · Business registration no. 455-86-01649<br>308, Daegu Scale-up Hub, 465 Dongdaegu-ro, Dong-gu, Daegu, Korea</p>
+  <p>Kinfora for Vet is software that measures respiratory rate from ward video, displays it, and alerts when it crosses a threshold set by the veterinarian. It does not diagnose disease or make clinical decisions.</p><p class="biz">LIMPID Corp. · Korea business registration no. 455-86-01649<br>Suite 308, Daegu Scale-up Hub, 465 Dongdaegu-ro, Dong-gu, Daegu, South Korea</p>
 </footer>
 
 <script>
@@ -779,7 +844,7 @@ footer .biz{font-size:13px;color:#56655C;line-height:1.7}
     var t=(now-T0)/1000;
     var target=18+Math.round(Math.sin(t/6)*3+(Math.sin(t/2.3)>.97?9:0));
     if(now-last>1400){last=now;heroRate+=Math.sign(target-heroRate);
-      hn.firstChild.nodeValue=heroRate;var hot=heroRate>=26;hs.textContent=hot?'Near threshold':'Stable';hs.classList.toggle('hot',hot);
+      hn.firstChild.nodeValue=heroRate;var hot=heroRate>=26;hs.textContent=hot?'Near threshold':'Below threshold';hs.classList.toggle('hot',hot);
       hmax.textContent=Math.max(24,heroRate);if(Math.random()<.05){cnt++;hcnt.textContent=cnt}}
     drawWave(ecg,heroRate,t,'#396D55',false);requestAnimationFrame(heroLoop);
   }
@@ -818,11 +883,11 @@ footer .biz{font-size:13px;color:#56655C;line-height:1.7}
     b.innerHTML='<small>'+c.n+'</small><span class="v">'+c.r+'</span>';
     b.addEventListener('click',function(){sel=i;refresh()});c.el=b;ward.appendChild(b)});
   function refresh(){
-    var th=+thr.value;thrV.textContent=th+' /min';
+    var th=+thr.value;thrV.textContent=th+'/min';
     cages.forEach(function(c,i){if(!c.r)return;c.el.setAttribute('aria-pressed',i===sel);c.el.classList.toggle('hot',c.r>=th)});
-    var c=cages[sel];big.textContent=c.r;selName.textContent=c.n+', '+c.s;
+    var c=cages[sel];big.textContent=c.r;selName.textContent=c.n+' · '+c.s;
     var anyHot=cages.filter(function(x){return x.r&&x.r>=th});
-    if(anyHot.length){var f=anyHot.sort(function(a,b){return b.r-a.r})[0];$('#toastT').textContent=f.n+' at '+f.r+'/min (threshold '+th+')';$('#toastS').textContent='Just now, replay that moment';toast.classList.add('show')}else{toast.classList.remove('show')}
+    if(anyHot.length){var f=anyHot.sort(function(a,b){return b.r-a.r})[0];$('#toastT').textContent=f.n+' reached '+f.r+'/min (threshold '+th+')';$('#toastS').textContent='Just now · Tap to replay';toast.classList.add('show')}else{toast.classList.remove('show')}
   }
   thr.addEventListener('input',refresh);refresh();
   (function dl(now){var t=now/1000,c=cages[sel];drawWave(cv,c.r,t,c.r>=+thr.value?'#FF6B6F':'#9ED2BC',true);requestAnimationFrame(dl)})(0);
@@ -849,7 +914,7 @@ footer .biz{font-size:13px;color:#56655C;line-height:1.7}
   (function(){
     var f=document.getElementById('leadForm');if(!f)return;
     var msg=document.getElementById('leadMsg'),btn=f.querySelector('button[type=submit]'),label=btn.textContent;
-    var M={"need": "Please fill in the fields marked * and agree to the privacy terms.", "mail": "Please check your email address.", "sending": "Sending…", "preview": "This is a preview, so nothing is sent yet. It will be connected at launch.", "done": "Thank you. We received your request and will be in touch.", "fail": "We could not send your request. Please try again in a moment."};
+    var M={"need": "Please fill in the fields marked * and agree to the privacy terms.", "mail": "Please check your email address.", "sending": "Sending…", "preview": "This is a preview, so nothing is sent yet. It will be connected at launch.", "done": "Thank you. We’ve received your request and will be in touch soon.", "fail": "We could not send your request. Please try again in a moment."};
     function say(t,err){msg.textContent=t;msg.classList.toggle('err',!!err)}
     f.addEventListener('submit',function(ev){
       ev.preventDefault();
