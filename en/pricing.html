@@ -2,6 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>/* 언어 자동 전환: 저장된 선택 > 브라우저 첫 언어. 검색 로봇은 넘기지 않음 */
+(function(){try{
+var K='kf_lang',p=location.pathname,isEn=/\/en(\/|$)/.test(p),cur=isEn?'en':'ko';
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.lang');if(a){try{localStorage.setItem(K,a.getAttribute('lang'))}catch(_){}}});
+if(/bot|crawl|spider|slurp|yeti|daum|preview|facebookexternalhit|kakaotalk|slack|twitter|linkedin|whatsapp|telegram|headless/i.test(navigator.userAgent))return;
+var s=null;try{s=localStorage.getItem(K)}catch(_){}
+var want=s||(/^ko(-|$)/i.test((navigator.languages&&navigator.languages[0])||navigator.language||'')?'ko':'en');
+if(want===cur)return;
+var np=isEn?p.replace(/\/en(\/|$)/,'/'):p.replace(/\/([^\/]*)$/,'/en/$1');
+location.replace(np+location.search+location.hash);
+}catch(e){}})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pricing | Kinfora for Vet</title>
 <meta name="description" content="Standard pricing will be announced later.">
