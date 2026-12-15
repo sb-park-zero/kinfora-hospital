@@ -669,6 +669,15 @@ body{margin:0!important}
 .fact .n{font-size:24px!important;white-space:nowrap}
 }
 </style>
+<style>/* 언어 버튼(2026-12-15) */
+.lang-sw{display:inline-flex;align-items:center;gap:2px;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px}
+.lang-sw>*{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;letter-spacing:.04em;color:#fff;text-decoration:none;border-radius:999px;padding:5px 10px;border:0!important;line-height:1}
+.lang-sw .cur{background:rgba(255,255,255,.14)}
+.lang-sw a:hover{background:rgba(255,255,255,.1)}
+.lang-sw svg{flex:none;display:block}
+@media(max-width:600px){.lang-sw .cur{display:none}.lang-sw>*{padding:4px 8px;font-size:12px}}
+
+</style>
 </head>
 <body>
 <header class="hero sub"><canvas id="wave" aria-hidden="true"></canvas>
@@ -676,7 +685,7 @@ body{margin:0!important}
     <nav class="nav2">
       <div class="nrow"><a class="logo" href="./"><img src="../assets/logo-nav.svg" alt="kinfora"><small>for Vet</small></a>
       <div class="ptabs"><a class="on" href="./">Ward camera</a><a href="about.html">About</a></div>
-      <div class="navlinks"><a class="home" href="https://kinfora.ai/global" target="_blank" rel="noopener">Kinfora for Home ↗</a><a class="lang" href="../faq.html" lang="ko">한국어</a>
+      <div class="navlinks"><a class="home" href="https://kinfora.ai/global" target="_blank" rel="noopener">Kinfora for Home ↗</a><span class="lang-sw"><span class="cur" aria-current="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9M12 3c-2.5 2.7-3.8 5.7-3.8 9s1.3 6.3 3.8 9"/></svg>Eng</span><a class="lang" href="../faq.html" lang="ko" aria-label="한국어"><svg viewBox="0 0 36 24" width="21" height="14" aria-hidden="true" style="border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12)"><rect width="36" height="24" fill="#fff"/><g transform="rotate(33.69 18 12)"><path d="M12 12a6 6 0 0 1 12 0z" fill="#CD2E3A"/><path d="M12 12a6 6 0 0 0 12 0z" fill="#0047A0"/><circle cx="15" cy="12" r="3" fill="#CD2E3A"/><circle cx="21" cy="12" r="3" fill="#0047A0"/></g><g fill="#111"><g transform="translate(7.35 4.9) rotate(123.69)"><rect x="-2.1" y="-1.45" width="4.2" height=".75"/><rect x="-2.1" y="-0.35" width="4.2" height=".75"/><rect x="-2.1" y="0.75" width="4.2" height=".75"/></g><g transform="translate(28.65 4.9) rotate(-123.69)"><rect x="-2.1" y="-1.45" width="1.8" height=".75"/><rect x=".3" y="-1.45" width="1.8" height=".75"/><rect x="-2.1" y="-0.35" width="4.2" height=".75"/><rect x="-2.1" y="0.75" width="1.8" height=".75"/><rect x=".3" y="0.75" width="1.8" height=".75"/></g><g transform="translate(7.35 19.1) rotate(56.31)"><rect x="-2.1" y="-1.45" width="4.2" height=".75"/><rect x="-2.1" y="-0.35" width="1.8" height=".75"/><rect x=".3" y="-0.35" width="1.8" height=".75"/><rect x="-2.1" y="0.75" width="4.2" height=".75"/></g><g transform="translate(28.65 19.1) rotate(-56.31)"><rect x="-2.1" y="-1.45" width="1.8" height=".75"/><rect x=".3" y="-1.45" width="1.8" height=".75"/><rect x="-2.1" y="-0.35" width="1.8" height=".75"/><rect x=".3" y="-0.35" width="1.8" height=".75"/><rect x="-2.1" y="0.75" width="1.8" height=".75"/><rect x=".3" y="0.75" width="1.8" height=".75"/></g></g></svg>Kor</a></span>
         <a class="btn glass nb" href="./#apply-beta">Join the beta</a><a class="btn lime nb" href="./#apply">Talk to us</a>
         <details class="menu"><summary>Menu</summary><div class="menu-p"><p class="mh">Ward camera</p><a href="./">Overview</a><a href="how-it-works.html">How it works</a><a href="setup.html">Setup</a><a href="evidence.html">Evidence</a><a href="security.html">Security</a><a href="pricing.html">Pricing</a><a class="on" href="faq.html">FAQ</a><p class="mh">LIMPID</p><a href="about.html">About</a><a href="https://kinfora.ai/global" target="_blank" rel="noopener">Kinfora for Home ↗</a></div></details>
       </div></div>
